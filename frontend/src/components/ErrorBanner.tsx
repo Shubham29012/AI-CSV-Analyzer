@@ -61,7 +61,7 @@ export function ErrorBanner({
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6l4 2m6-2a10 10 0 1 1-20 0 10 10 0 0 1 20 0Z" />
       </svg>
       <div>
-        <p className="font-semibold">Free trial's daily AI quota is used up</p>
+        <p className="font-semibold">Free trial&apos;s daily AI quota is used up</p>
         <p className="mt-0.5 text-amber-700 dark:text-amber-300/90">
           {liveRemainingMs !== null && liveRemainingMs > 0 ? (
             <>

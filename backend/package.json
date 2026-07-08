@@ -1,0 +1,33 @@
+{
+  "name": "groweasy-csv-importer-backend",
+  "version": "1.0.0",
+  "description": "AI-powered CSV to CRM importer backend",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "tsx watch --clear-screen=false src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-rate-limit": "^8.5.2",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^4.104.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/multer": "^1.4.12",
+    "@types/node": "^20.14.9",
+    "tsx": "^4.23.0",
+    "typescript": "^5.5.4",
+    "vitest": "^3.2.0"
+  }
+}

@@ -4,7 +4,6 @@ An AI-powered CSV importer that accepts lead exports in **any column layout** (F
 real-estate CRMs, sales reports, manually built spreadsheets, ...) and intelligently maps them into the
 GrowEasy CRM schema using Groq.
 
-**Position applied for:** _\<fill in: Intern / Full-Time\>_
 
 ## How it works
 
